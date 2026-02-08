@@ -1,0 +1,99 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #e2e8f0;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 760px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: rgba(15, 23, 42, 0.65);
+  border: 1px solid #334155;
+  border-radius: 16px;
+}
+
+h1, h2 {
+  margin: 0;
+}
+
+.subtitle {
+  margin-top: .5rem;
+  color: #94a3b8;
+}
+
+.buttons {
+  margin-top: 1rem;
+  display: flex;
+  gap: .8rem;
+  flex-wrap: wrap;
+}
+
+button {
+  border: 1px solid #475569;
+  background: #1e293b;
+  color: #f8fafc;
+  padding: .7rem 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform .15s ease, background .15s ease;
+}
+
+button:hover {
+  background: #334155;
+  transform: translateY(-1px);
+}
+
+.status {
+  margin-top: 1.2rem;
+  padding: 1rem;
+  border: 1px solid #334155;
+  border-radius: 12px;
+}
+
+.result {
+  margin-top: .6rem;
+  font-weight: 700;
+}
+
+.scoreboard {
+  margin-top: 1rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: .7rem;
+  margin-top: .6rem;
+}
+
+.grid > div {
+  background: #0b1220;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: .8rem;
+  text-align: center;
+}
+
+.grid span {
+  display: block;
+  color: #94a3b8;
+}
+
+.grid b {
+  font-size: 1.3rem;
+}
+
+.reset {
+  margin-top: 1rem;
+  width: 100%;
+}
